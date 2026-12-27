@@ -1,1 +1,2 @@
 - [app-doc-reader] STARTED Build document-to-audio reader with library (worktree: ../Audio Maker-app-doc-reader)
+- [repo-add-mit-license] DONE Add an MIT LICENSE; this public repo had none (worktree: ../Audio Maker-repo-add-mit-license)
